@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "SGDiam: a Lean 4 check of \"Diameters of Schrijver graphs\" (Theorems 1.1 and 2.1 for every k ≥ 1 and the finite claims, with no named input)"
+version: "1"
+authors:
+  - family-names: "Tomar"
+    given-names: "Tejasvi Singh"
+date-released: "2026-12-23"
+license: "Apache-2.0"
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "Schrijver graphs"
+  - "graph diameter"
+references:
+  - type: article
+    title: "Diameters of Schrijver graphs"
+    authors:
+      - family-names: "Tomar"
+        given-names: "Tejasvi Singh"
+    year: 2026
+    doi: "10.5281/zenodo.25545048"

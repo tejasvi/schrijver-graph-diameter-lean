@@ -1,0 +1,12 @@
+# Dependency order of the recorded build: one wave per line; every file imports only files of
+# earlier waves (and Mathlib).
+ 1: SGCrit/Spec.lean
+ 2: SGCrit/Basic.lean SGDiam/Spec.lean
+ 3: SGDiam/Gen.lean SGDiam/DrumSpec.lean
+ 4: SGDiam/BFS.lean SGDiam/DrumDist.lean SGDiam/IsoSpec.lean
+ 5: SGDiam/Rot.lean SGDiam/Thm11.lean
+ 6: SGDiam/Check.lean SGDiam/DrumIso.lean
+ 7: SGDiam/Small.lean
+ 8: SGDiam/Big.lean
+ 9: SGDiam/Main.lean
+10: SGDiam.lean AxiomsCheck/SGDiamAxioms.lean
