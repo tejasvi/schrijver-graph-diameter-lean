@@ -23,13 +23,16 @@ regular vertices of Schrijver graphs are critical". Only `SG`, `SGVert`, `CycInd
 `SGCrit.Spec` are statements proved only in that formalization (its module `SGCrit.Main` is not part of this
 package).
 
-Theorem 1.1 of the note for every `k ≥ 1` is `SGDiam.thm11_all` (statement `stmt_thm11_all` in `SGDiam.IsoSpec`),
-with no named input; Theorem 2.1 of the note, the drum isomorphism of Simonyi and Tardos, is `SGDiam.st`. Not
-formalized: the properties of `γ` stated in Section 2 other than `γ ∘ γ = id`; the identity
-`D(SG(2k+1,k)) - D(SG(2k+2,k)) = ⌊k/4⌋` of Section 1 and the comparison of (1) with Theorem 1.1 for general `k`;
-Remark 3.1; Section 4 (Proposition 4.1, Lemmas 4.2–4.6, Proposition 4.7, Theorem 4.8); Conjecture 5.2; and the
-computations of Section 5 other than those stated in this package (the row `r = 2` of Table 1 follows from
-`SGDiam.thm11_all`).
+Theorem 1.1 of the note for every `k ≥ 1` is `SGDiam.thm11_all` (statement `stmt_thm11_all` in `SGDiam.IsoSpec`), with
+no named input; Theorem 2.1 of the note, the drum isomorphism of Simonyi and Tardos, is `SGDiam.st`. Theorems 1.2, 1.3
+and 4.3, Proposition 4.1, Corollary 4.4, and the statements of Section 1 on `SG(2k+1,k)` and on equation (1) are stated
+in `SGDiam.SpecMono`, `SGDiam.SpecR3`, `SGDiam.SpecUpper` and `SGDiam.SpecLower`. Not formalized: the results that
+Section 1 quotes from the literature and the finitely many cases of Conjecture 1 that it decides by computed values; the
+properties of `γ` stated in Section 2 other than `γ ∘ γ = id`; Remark 3.1; the results on Kneser graphs quoted in the
+proof of Proposition 4.1 (not needed here); in Section 5, the converse direction of Lemma 5.3 and Remark 5.5; in Section
+6, the description of vertices by the sets `Π_q` and the computation reported at the end; Conjecture 7.2; and the
+comparisons and computations of Section 7 other than those stated in this package (the row `r = 2` of Table 1 follows
+from `SGDiam.thm11_all`).
 -/
 
 namespace SGDiam
@@ -78,18 +81,18 @@ at distance `8`, and `D(SG(22,10)) = 8`, while (1) gives `7`. -/
 def stmt_C1' : Prop :=
   (SG 22 10).dist u22 w22 = 8 ∧ (SG 22 10).diam = 8 ∧ publishedFormula 10 = 7
 
-/-- (C2) Equation (2) is false; the first example of Corollary 5.1 of the note (`k = 10`, `r = 2`):
+/-- (C2) Equation (2) is false; the first example of Corollary 7.1 of the note (`k = 10`, `r = 2`):
 `D(SG(22,10)) = 8` and `D(SG(23,10)) = 6`. -/
 def stmt_C2 : Prop :=
   (SG 22 10).diam = 8 ∧ (SG 23 10).diam = 6 ∧ ¬ PublishedConjecture2
 
-/-- (C2') The second example of Corollary 5.1 of the note (`k = 11`, `r = 2`): `D(SG(24,11)) = 9` and
+/-- (C2') The second example of Corollary 7.1 of the note (`k = 11`, `r = 2`): `D(SG(24,11)) = 9` and
 `D(SG(25,11)) = 7`, so (2) fails at `(k, r) = (11, 2)` since `9 > 7 + 1`; here (1) gives the correct value
 `⌊33/4⌋ + 1 = 9`. -/
 def stmt_C2' : Prop :=
   (SG 24 11).diam = 9 ∧ publishedFormula 11 = 9 ∧ (SG 25 11).diam = 7
 
-/-- The first values in Table 1 of the note for `r = 3` (`k = 7, …, 11`), consistent with Conjecture 5.2 of the
+/-- The first values in Table 1 of the note for `r = 3` (`k = 7, …, 11`), consistent with Conjecture 7.2 of the
 note: `D(SG(17,7)) = 5`, `D(SG(19,8)) = 6`, `D(SG(21,9)) = 6`, `D(SG(23,10)) = 6`, `D(SG(25,11)) = 7`. -/
 def stmt_r3 : Prop :=
   (SG 17 7).diam = 5 ∧ (SG 19 8).diam = 6 ∧ (SG 21 9).diam = 6 ∧ (SG 23 10).diam = 6 ∧ (SG 25 11).diam = 7

@@ -5,7 +5,7 @@ import Mathlib.Tactic.IntervalCases
 # The finite claims
 
 * `C1 : stmt_C1`, `C1' : stmt_C1'`: equation (1) of the note fails at `k = 6` and at `k = 10`;
-* `C2 : stmt_C2`, `C2' : stmt_C2'`: equation (2) of the note is false; the first two examples of Corollary 5.1;
+* `C2 : stmt_C2`, `C2' : stmt_C2'`: equation (2) of the note is false; the first two examples of Corollary 7.1;
 * `r3 : stmt_r3`: the first values in Table 1 of the note for `r = 3`;
 * `small : stmt_small`: Theorem 1.1 of the note for `1 ≤ k ≤ 12`.
 -/
@@ -25,14 +25,14 @@ theorem C1 : stmt_C1 := by
 /-- (C1') Equation (1) fails at `k = 10`: `D(SG(22,10)) = 8 ≠ 7`, with a pair at distance `8`. -/
 theorem C1' : stmt_C1' := ⟨dist_u22_w22, diam_22_10, by decide⟩
 
-/-- (C2) Equation (2) is false, by its instance `k = 10`, `r = 2` (Corollary 5.1, first example). -/
+/-- (C2) Equation (2) is false, by its instance `k = 10`, `r = 2` (Corollary 7.1, first example). -/
 theorem C2 : stmt_C2 := by
   refine ⟨diam_22_10, diam_23_10, fun h => ?_⟩
   have h10 := (h 10 2 le_rfl (by decide)).2
   rw [show 2 * 10 + 2 = 22 from rfl, show 22 + 1 = 23 from rfl, diam_22_10, diam_23_10] at h10
   exact absurd h10 (by decide)
 
-/-- (C2') Corollary 5.1, second example: `D(SG(24,11)) = 9` and `D(SG(25,11)) = 7`. -/
+/-- (C2') Corollary 7.1, second example: `D(SG(24,11)) = 9` and `D(SG(25,11)) = 7`. -/
 theorem C2' : stmt_C2' := ⟨diam_24_11, by decide, diam_25_11⟩
 
 /-- The first values in Table 1 for `r = 3`. -/

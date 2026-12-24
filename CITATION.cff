@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this formalization, please cite it as below."
-title: "SGDiam: a Lean 4 check of \"Diameters of Schrijver graphs\" (Theorems 1.1 and 2.1 for every k ≥ 1 and the finite claims, with no named input)"
-version: "1"
+title: "SGDiam: a Lean 4 check of \"Diameters of Schrijver graphs\" (Theorems 1.1, 1.2, 1.3, 2.1 and 4.3 and the finite claims, with no named input)"
+version: "2"
 authors:
   - family-names: "Tomar"
     given-names: "Tejasvi Singh"
-date-released: "2026-12-23"
+date-released: "2026-12-24"
 license: "Apache-2.0"
 keywords:
   - "Lean 4"
@@ -20,4 +20,4 @@ references:
       - family-names: "Tomar"
         given-names: "Tejasvi Singh"
     year: 2026
-    doi: "10.5281/zenodo.25545048"
+    doi: "10.5281/zenodo.25596866"
